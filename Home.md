@@ -1,7 +1,2 @@
-# Welcome to the BrewTempController wiki!
-
-Design Details
-
-![](https://github.com/jslawinsk/BrewTempController/blob/master/Doumentation/BrewTemp%20Controller_bb.png)
-
+The Brew Temp Controller project is an Arduino bases temperature controller. It may be used to control heat and cooling devices. It also optionally interfaces to the Brewery Services project. The Brewery Services application has an option to poll the Brew Temp Controller and log temperature data. The Brewery Services application also has the option to change target temperatures and to manually control heat and cooling devices.
 
